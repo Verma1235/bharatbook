@@ -1,0 +1,55 @@
+
+
+.font-h {
+    font-family: "Acme", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+
+.header_internal_cont {
+   
+    height: 42px;
+    width:auto ;
+    padding: 0px 5px;
+    background: var(--bg_color);
+    margin: 1px;
+  /*  border: 1px solid var(--color);*/
+    display: flex;
+
+    align-items: center;
+}
+
+.h_title {
+    color: var(--color);
+    margin-left: 5px;
+
+}
+
+#HEADR_BOX1 {
+    justify-content: center;
+}
+
+#HEADR_BOX2 {
+    justify-content: space-evenly;
+}
+
+.ICON_BOX {
+    height: 40px;
+    width: 40px;
+    background: var(--bg_color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15pt;
+    font-weight: var(--font_weight);
+    color: var(--color);
+}
+.ICON_BOX:focus{
+    background:var(--color);
+    border-radius: 10px;
+    border: 3.5px solid var(--bg_color);
+    box-sizing: border-box;
+    padding: 0px;
+    color: var(--bg_color);
+}

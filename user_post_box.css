@@ -1,0 +1,251 @@
+.user_data_cont_box,
+.footer_post_cont {
+    height: 50px;
+    width: 100%;
+    background: var(--bg_color);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 0 10px;
+
+}
+
+.user_post_header_internal_cont {
+    height: 45px;
+
+    background: var(--bg_color);
+    margin: 15px 2px;
+
+
+}
+
+.ICON_BOX_user {
+    height: 40px;
+    width: 40px;
+    background: var(--bg_color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15pt;
+    font-weight: var(--font_weight);
+    color: var(--color);
+}
+
+.box {
+    display: flex;
+    align-items: center;
+
+}
+
+.box1 {
+    justify-content: center;
+}
+
+.box2 {
+    justify-content: space-evenly;
+}
+
+.bopx3 {
+    justify-content: space-between;
+}
+
+.icon_box {
+    border-radius: 50%;
+}
+
+.text_box {
+    width: 77% !important;
+    height: 35px !important;
+}
+
+.m-2 {
+    margin: 5px !important;
+}
+
+
+.box-width-auto {
+    width: auto !important;
+}
+
+.icon-border {
+    border: 2px solid var(--color);
+}
+
+.text_BOX {
+    height: 40px;
+    width: 40px;
+    background: var(--bg_color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15pt;
+    font-weight: var(--font_weight);
+    color: var(--color);
+    margin-left: 5px;
+    overflow-y: scroll;
+}
+
+.user_post_box {
+    max-width: 320px !important;
+    min-width: 300px;
+    margin: 9px;
+    /* border:1px solid var(--color); */
+    border-radius: 8px;
+    /* box-shadow: 1px 2px 3px rgb(133, 130, 130),-1px -2px 3px rgb(114, 113, 113); */
+}
+
+.post_cont {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    margin-bottom: 56px;
+
+}
+
+.img_post_cont {
+    max-height: 300px;
+    min-height: auto;
+    background: var(--color);
+    width: 100%;
+    padding: 0px;
+    background-size: 100% 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+
+
+
+
+}
+
+.footer_post_cont {
+    background: var(--bg_color) !important;
+    width: 100% !important;
+    height: 40px !important;
+
+}
+
+.footer_sub_cont {
+    width: auto;
+    max-width: 47%;
+    height: 100%;
+
+    background: var(--bg_color);
+
+}
+
+.footer_post_comment {
+    height: 70px;
+    background: var(--bg_color);
+    width: 100%;
+}
+
+.likes_box {
+    height: 40%;
+    min-width: 20%;
+    max-width: 30%;
+    background: var(--bg_color);
+    border: none;
+    margin: 2px 12px;
+    font-size: small;
+    display: flex;
+    align-items: center;
+    color: var(--color);
+    font-weight: bolder;
+    padding: 5px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.comments_box {
+    height: 52%;
+    width: 99%;
+    background: var(--bg_color);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.input_comment {
+    height: 95%;
+    width: 80%;
+    box-sizing: border-box;
+    padding: 10px;
+    filter: drop-shadow(0 0.5px 2px silver);
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    background: var(--bg_color);
+   
+    outline: none;
+    border: none;
+    font-family: "Acme", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: var(--color);
+}
+.input_comment:focus{
+    border: none;
+}
+
+::placeholder {
+    font-family: "Acme", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: var(--color);
+
+}
+.btn_comment_submit{
+    height: 95%;
+    width: 15%;
+    box-sizing: border-box;
+    padding: 15px;
+    filter: drop-shadow(0 0.5px 2px silver);
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border:none;
+    background: var(--color);
+    font-family: "Acme", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: var(--bg_color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+  
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width:1065px) {
+    .post_cont {
+        justify-content: space-evenly;
+
+    }
+}
+
+@media screen and (min-width:900px) {
+    .post_cont {
+        margin-left: 5%;
+        box-sizing: border-box;
+    }
+}

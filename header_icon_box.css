@@ -1,0 +1,33 @@
+
+
+.icon_and_name_box{
+ height: 85px;
+ width: 85px;
+ background: var(--bg_color);
+ margin: 2px;
+ display: flex;
+ flex-wrap: wrap;
+ align-items: center;
+ justify-content: center;
+ padding: 2px;
+
+}
+.img_cont_status{
+
+    height: 62px;
+    width: 62px;
+    background: var(--bg_color);
+    border-radius: 50%;
+    border:2px solid var(--color);
+    background: rgb(50, 48, 48);
+
+}
+
+.status_name_box{
+    height: 20px;
+    width: 95%;
+    color: var(--color);
+    background:var(--bg_color);
+    text-align: center;
+    overflow: hidden;
+}
